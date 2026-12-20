@@ -1,8 +1,8 @@
 # Locus-specific-FADS-susceptibility-across-benign-colorectal-neoplasms-and-colorectal-cancer
 # Reproducible R Code Archive
 
-**Manuscript:** *Locus-specific FADS susceptibility shared across benign colorectal neoplasms and colorectal cancer without reproducible cancer-specific metabolic divergence*
-**Target Journal:** *European Journal of Epidemiology*
+**Manuscript:** The fatty acid desaturase (FADS) locus underlies shared lipid susceptibility across benign colorectal neoplasms and colorectal cancer
+
 
 ## Overview
 
